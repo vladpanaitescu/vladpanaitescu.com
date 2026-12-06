@@ -4,6 +4,42 @@ import { initI18n, getCurrentLang, translationData } from './i18n.js';
 // ===== BEHANCE PROJECTS DATA — matched exactly to Behance profile =====
 const projects = [
   {
+    "id": "9507",
+    "title": "9507",
+    "cover": "/Images/covers/9507.jpg",
+    "tags": [
+      "Creative Direction",
+      "Art Direction",
+      "Illustration"
+    ],
+    "behanceUrl": "https://www.behance.net/gallery/259537565/9507",
+    "content": [
+      {
+        "type": "text",
+        "html": "<div>9507 — an original animated series I created for BGS Grup, Romania's largest security company, to grow their social media organically.</div><div>Instead of ads, a recurring hero: Agent 9507, named after the company's emergency number, wearing the real BGS uniform and driving the real fleet. No prices, no hard sell. The brand lives in the character.</div><div>Episode 1 – From forgotten keys to stubborn cats: on his patrol, the agent quietly fixes small everyday problems without ever stopping. Safety is mostly quiet.<br></div>",
+        "align": "center"
+      },
+      {
+        "type": "video",
+        "src": "https://www-ccv.adobe.io/v1/player/ccv/P5RVtG6gY75/embed?api_key=behance1&bgcolor=%23191919"
+      },
+      {
+        "type": "text",
+        "html": "<div>Episode 2 – Alarm: a panic button at night, the BGS signal in the sky, a race through the rain, and a cliffhanger that turns into a follow: \"Will he make it in time?\"<br></div>",
+        "align": "center"
+      },
+      {
+        "type": "video",
+        "src": "https://www-ccv.adobe.io/v1/player/ccv/SruWhUydubN/embed?api_key=behance1&bgcolor=%23191919"
+      },
+      {
+        "type": "text",
+        "html": "<div>Idea, script, art direction, edit: Vlad Panaitescu</div><div>Tools: Higgsfield (Seedance, MAGI-2), Nano Banana Pro, Blender, Premiere Pro, three.js</div>",
+        "align": "center"
+      }
+    ]
+  },
+  {
     "id": "video-ai-workflows",
     "title": "Creative Video Production & AI Workflows",
     "cover": "/Images/covers/video-ai-workflows.jpg",
