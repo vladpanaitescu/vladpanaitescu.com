@@ -4,6 +4,33 @@ import { initI18n, getCurrentLang, translationData } from './i18n.js';
 // ===== BEHANCE PROJECTS DATA — matched exactly to Behance profile =====
 const projects = [
   {
+    "id": "how-did-he-get-in",
+    "title": "How Did He Get In? | Christmas Cinema Commercial",
+    "cover": "/Images/covers/how-did-he-get-in.png",
+    "tags": [
+      "Creative Direction",
+      "Art Direction",
+      "Directing"
+    ],
+    "behanceUrl": "https://www.behance.net/gallery/259705819/How-Did-He-Get-In-Christmas-Cinema-Commercial",
+    "content": [
+      {
+        "type": "text",
+        "html": "<div>Security advertising usually sells fear: the broken lock, the empty room, the phone call nobody wants. We wanted the opposite. A BGS home is so well protected that the only one who gets in uninvited is the one everyone is waiting for. The joke is on the burglars, and the warmth belongs to the family. Safety isn't a wall in this story. It's what lets a family fall asleep on Christmas Eve without a second thought.<br></div>",
+        "align": "center"
+      },
+      {
+        "type": "video",
+        "src": "https://www-ccv.adobe.io/v1/player/ccv/Lc9xgrmzAbY/embed?api_key=behance1&bgcolor=%23191919"
+      },
+      {
+        "type": "text",
+        "html": "<div>The script - designed as a 30 second cinema spot</div><div><br></div><div>Christmas Eve in a quiet suburb. The lights are up, the snow has settled and every window glows amber. Inside, a family decorates the tree. The boy hangs his first bauble, his father crowns the tree with a golden star, and later his mother tucks him in and pulls the blanket up to his chin. Then the house goes still.</div><div>Downstairs, someone is moving through the dark living room. Santa sets his sack down by the fireplace and gets to work.</div><div><br></div><div>Outside, two burglars stand in balaclavas at a frosted window. They've done their homework: right size, right street, right night. But between them and the glow inside is a small octagonal sticker that reads BGS, Protected Property. They watch Santa through the glass in silence, until one of them leans in and whispers the only question that matters:</div>",
+        "align": "center"
+      }
+    ]
+  },
+  {
     "id": "9507",
     "title": "9507",
     "cover": "/Images/covers/9507.jpg",
